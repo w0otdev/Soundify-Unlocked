@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "soundify-reborn",
+  "version": "1.4+offline.1",
+  "name": "Soundify Offline",
+  "description": "Local sound effects and customization. Bundled audio, no account, hardware ID, license service, or remote resource loader.",
+  "authors": [
+    "XylophVex_99"
+  ],
+  "contact": {
+    "homepage": ""
+  },
+  "license": "",
+  "icon": "assets/soundify-reborn/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.soundify.client.SoundifyClient"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "soundify-reborn.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "jars": [
+    {
+      "file": "META-INF/jars/jlayer-1.0.1.4.jar"
+    },
+    {
+      "file": "META-INF/jars/lwjgl-tinyfd-3.4.3-natives-linux.jar"
+    },
+    {
+      "file": "META-INF/jars/lwjgl-tinyfd-3.4.3-natives-macos-arm64.jar"
+    },
+    {
+      "file": "META-INF/jars/lwjgl-tinyfd-3.4.3-natives-macos.jar"
+    },
+    {
+      "file": "META-INF/jars/lwjgl-tinyfd-3.4.3-natives-windows-arm64.jar"
+    },
+    {
+      "file": "META-INF/jars/lwjgl-tinyfd-3.4.3-natives-windows.jar"
+    },
+    {
+      "file": "META-INF/jars/lwjgl-tinyfd-3.4.3.jar"
+    },
+    {
+      "file": "META-INF/jars/mp3spi-1.9.5.4.jar"
+    },
+    {
+      "file": "META-INF/jars/tritonus-share-0.3.7.4.jar"
+    }
+  ]
+}
